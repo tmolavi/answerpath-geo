@@ -219,3 +219,11 @@ pytest tests/ -v
 
 Developed by **Taghi Molavi** — [molavi.pro](https://molavi.pro)  
 License: [MIT](LICENSE).
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## Architecture & Ecosystem Integration
+
+- **Ecosystem Layer**: `Layer 4: GEO Intelligence`
+- **Role**: Entity & answer-path GEO analysis module within Layer 4, complementary to `sage-audit` and `geo-scope`.
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->
