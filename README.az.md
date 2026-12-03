@@ -24,3 +24,11 @@ answerpath https://example.com --count 30
 Alət lokal işləyir; API açarı, LLM, GPU və ya xarici hesab girişi tələb etmir.
 
 [PyPI](https://pypi.org/project/answerpath-geo/) · [GitHub](https://github.com/tmolavi/answerpath-geo) · [Molavi.pro](https://molavi.pro)
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## Memarlıq və Ekosistem İnteqrasiyası
+
+- **Ecosystem Layer**: `Layer 4: GEO Intelligence`
+- **Role**: 4-cü Qat (GEO Intelligence) daxilində `sage-audit` və `geo-scope` ilə tamamlayıcı varlıq və cavab yolu analiz modulu.
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->

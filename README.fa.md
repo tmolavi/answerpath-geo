@@ -70,3 +70,11 @@ answerpath "خدمات سئو" --input ./support-logs.json --no-generated
 - `benchmark_prompts.json`: جهت ارزیابی رتبه‌بندی در GEO-Scope
 
 لینک‌ها: [PyPI](https://pypi.org/project/answerpath-geo/) · [GitHub](https://github.com/tmolavi/answerpath-geo) · [Molavi.pro](https://molavi.pro)
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## معماری و یکپارچه‌سازی در اکوسیستم
+
+- **Ecosystem Layer**: `Layer 4: GEO Intelligence`
+- **Role**: ماژول تحلیل مسیر پاسخ و موجودیت در لایه ۴ (GEO Intelligence)، مکمل `sage-audit` و `geo-scope`.
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->
